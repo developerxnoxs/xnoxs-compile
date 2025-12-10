@@ -1,0 +1,19 @@
+exclude:
+- ./src/tests
+- ./src/__pycache__
+generate_stubs: false
+hooks:
+  post_compile: ''
+  pre_compile: ''
+incremental: true
+logging:
+  file: ''
+  level: INFO
+obfuscate: none
+optimize: 2
+output: ./dist
+parallel: 4
+recursive: true
+sources:
+- ./src
+verbose: false
