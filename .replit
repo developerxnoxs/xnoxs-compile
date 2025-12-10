@@ -15,15 +15,15 @@ author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "workflow.run"
-args = "PyCompiler"
+args = "Compile Example"
 
 [[workflows.workflow]]
-name = "PyCompiler"
+name = "Compile Example"
 author = "agent"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "python pycompiler.py --help"
+args = "python pycompiler.py example.py -o ./output -v --verify"
 
 [workflows.workflow.metadata]
 outputType = "console"
