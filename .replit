@@ -21,9 +21,9 @@ args = "Compile Example"
 name = "Compile Example"
 author = "agent"
 
+[workflows.workflow.metadata]
+outputType = "console"
+
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "python pycompiler.py example.py -o ./output -v --verify"
-
-[workflows.workflow.metadata]
-outputType = "console"
